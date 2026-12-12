@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-11T03:59:53+00:00",
+  "built_at_utc": "2026-12-12T03:52:03+00:00",
   "seasons": {
     "2025": {
       "max_week": 18,
@@ -16,8 +16,8 @@
       ]
     },
     "2026": {
-      "max_week": 13,
-      "plays": 24692,
+      "max_week": 14,
+      "plays": 24820,
       "ftn": true,
       "snaps": true,
       "participation": false,
